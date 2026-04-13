@@ -7,22 +7,22 @@ annotate service.Incidents with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Label : 'customer_ID',
+                Label : '{i18n>Customer}',
                 Value : customer_ID,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'title',
+                Label : '{i18n>Description}',
                 Value : title,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'urgency_code',
+                Label : '{i18n>Urgency}',
                 Value : urgency_code,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'status_code',
+                Label : '{i18n>Status}',
                 Value : status_code,
             },
         ],
@@ -58,11 +58,11 @@ annotate service.Incidents with @(
         {
             $Type : 'UI.DataField',
             Value : customer.firstName,
-            Label : 'firstName',
+            Label : '{i18n>Name}',
         },
         {
             $Type : 'UI.DataField',
-            Label : '{i18n>Title}',
+            Label : '{i18n>Description}',
             Value : title,
         },
         {
@@ -130,6 +130,10 @@ annotate service.Incidents with {
                 {
                     $Type : 'Common.ValueListParameterDisplayOnly',
                     ValueListProperty : 'email',
+                },
+                {
+                    $Type : 'Common.ValueListParameterDisplayOnly',
+                    ValueListProperty : 'lastName',
                 },
             ],
         },
